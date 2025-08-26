@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Course — E-Learn</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+<div class="container">
+<a href="index.html" class="brand">E-Learn</a>
+<nav>
+<a href="courses.html">Courses</a>
+<a href="progress.html">Progress</a>
+</nav>
+</div>
+</header>
+
+
+<main class="container course-page">
+<div class="course-left">
+<div class="video-wrapper">
+<!-- Embedded video (YouTube) -->
+<iframe id="course-video" width="100%" height="400" src="" frameborder="0" allowfullscreen></iframe>
+</div>
+
+
+<section class="deliverables">
+<h3>Deliverables</h3>
+<ul id="deliverables-list"></ul>
+</section>
+</div>
+
+
+<aside class="course-right">
+<h2 id="course-title"></h2>
+<p id="course-desc"></p>
+
+
+<div class="progress-box">
+<label>Lesson progress</label>
+<progress id="course-progress" value="0" max="100"></progress>
+<div id="progress-percent">0%</div>
+<button id="mark-complete" class="btn small">Mark Lesson Complete</button>
+</div>
+
+
+<div class="lessons-list">
+<h4>Lessons</h4>
+<ol id="lessons"></ol>
+</div>
+</aside>
+</main>
+
+
+<footer class="site-footer">
+<div class="container">© <span id="year3"></span> E-Learn</div>
+</footer>
+
+
+<script src="main.js"></script>
+</body>
+</html>
